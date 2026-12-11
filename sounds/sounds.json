@@ -1,0 +1,170 @@
+[
+  {
+    "file": "candle_flame_loop.mp3",
+    "role": "candle_flame_loop",
+    "loop": true,
+    "suggestedVolume": 0.5,
+    "trimStart": null,
+    "trimEnd": null
+  },
+  {
+    "file": "candle_pop_layer.mp3",
+    "role": "candle_flame_loop_layer",
+    "loop": true,
+    "suggestedVolume": 0.25,
+    "trimStart": null,
+    "trimEnd": null
+  },
+  {
+    "file": "match_strike_01.mp3",
+    "role": "match_strike",
+    "loop": false,
+    "suggestedVolume": 0.6,
+    "trimStart": null,
+    "trimEnd": null
+  },
+  {
+    "file": "match_strike_02.mp3",
+    "role": "match_strike",
+    "loop": false,
+    "suggestedVolume": 0.7,
+    "trimStart": null,
+    "trimEnd": null
+  },
+  {
+    "file": "quill_scratch_long.mp3",
+    "role": "quill_scratch",
+    "loop": false,
+    "suggestedVolume": 0.45,
+    "trimStart": 4.0,
+    "trimEnd": 40.0
+  },
+  {
+    "file": "quill_scratch_01.mp3",
+    "role": "quill_scratch",
+    "loop": false,
+    "suggestedVolume": 0.4,
+    "trimStart": null,
+    "trimEnd": null
+  },
+  {
+    "file": "quill_scratch_02.mp3",
+    "role": "quill_scratch",
+    "loop": false,
+    "suggestedVolume": 0.9,
+    "trimStart": null,
+    "trimEnd": null
+  },
+  {
+    "file": "quill_dip_01.mp3",
+    "role": "quill_dip",
+    "loop": false,
+    "suggestedVolume": 0.3,
+    "trimStart": null,
+    "trimEnd": null
+  },
+  {
+    "file": "quill_dip_02.mp3",
+    "role": "quill_dip",
+    "loop": false,
+    "suggestedVolume": 0.3,
+    "trimStart": null,
+    "trimEnd": null
+  },
+  {
+    "file": "quill_inkwell_sequence.mp3",
+    "role": "quill_dip",
+    "loop": false,
+    "suggestedVolume": 0.3,
+    "trimStart": 8.3,
+    "trimEnd": 13.6
+  },
+  {
+    "file": "page_turn_01.mp3",
+    "role": "page_turn",
+    "loop": false,
+    "suggestedVolume": 0.45,
+    "trimStart": null,
+    "trimEnd": null
+  },
+  {
+    "file": "page_turn_02.mp3",
+    "role": "page_turn",
+    "loop": false,
+    "suggestedVolume": 1.0,
+    "trimStart": null,
+    "trimEnd": null
+  },
+  {
+    "file": "page_turn_03.mp3",
+    "role": "page_turn",
+    "loop": false,
+    "suggestedVolume": 0.45,
+    "trimStart": null,
+    "trimEnd": null
+  },
+  {
+    "file": "book_open_02.mp3",
+    "role": "book_open",
+    "loop": false,
+    "suggestedVolume": 0.35,
+    "trimStart": 0.4,
+    "trimEnd": 2.1
+  },
+  {
+    "file": "book_close_01.mp3",
+    "role": "book_close",
+    "loop": false,
+    "suggestedVolume": 0.35,
+    "trimStart": 0.5,
+    "trimEnd": 1.8
+  },
+  {
+    "file": "book_close_02.mp3",
+    "role": "book_close",
+    "loop": false,
+    "suggestedVolume": 0.35,
+    "trimStart": null,
+    "trimEnd": null
+  },
+  {
+    "file": "clock_tick_01.mp3",
+    "role": "clock_tick",
+    "loop": true,
+    "suggestedVolume": 0.2,
+    "trimStart": null,
+    "trimEnd": null
+  },
+  {
+    "file": "clock_tick_02.mp3",
+    "role": "clock_tick",
+    "loop": true,
+    "suggestedVolume": 0.2,
+    "trimStart": null,
+    "trimEnd": null
+  },
+  {
+    "file": "room_rain_window.mp3",
+    "role": "room_ambience",
+    "loop": true,
+    "suggestedVolume": 0.35,
+    "trimStart": null,
+    "trimEnd": null
+  },
+  {
+    "file": "music/music_bach_siloti_prelude_b_minor.m4a",
+    "role": "music",
+    "loop": false,
+    "suggestedVolume": 0.3,
+    "trimStart": null,
+    "trimEnd": null
+  },
+  {
+    "file": "music/music_haydn_lark_adagio_cantabile.m4a",
+    "role": "music",
+    "loop": false,
+    "suggestedVolume": 0.3,
+    "trimStart": null,
+    "trimEnd": null
+  }
+]
